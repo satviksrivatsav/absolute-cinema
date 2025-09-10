@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <item name="cursorImageView" type="id">cursorImageView</item>
-    <item name="webView" type="id">webView</item>
+    <item name="cursorImageView" type="id"/>
+    <item name="webView" type="id"/>
 </resources>
